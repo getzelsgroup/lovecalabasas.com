@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Love Calabasas welcomes AI search crawlers (GPTBot, OAI-SearchBot,
+# ChatGPT-User, ClaudeBot, Claude-User, PerplexityBot, Perplexity-User,
+# Google-Extended). The wildcard rule above already permits them.
+
+Sitemap: https://lovecalabasas.com/sitemap.xml
