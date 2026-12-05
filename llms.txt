@@ -1,10 +1,13 @@
 # Love Calabasas
 
-> A local guide to Calabasas, California: events, parks and trails, restaurants, neighborhoods, history and housing market numbers. Written by Getzels Group, a Calabasas real estate team at Christie's International Real Estate Southern California. Every fact names its source, and each page shows when it was last checked. No paid listings.
+> A love letter and local guide to Calabasas, California: true stories, events, parks and trails, restaurants, neighborhoods, history and housing market numbers. Written by Getzels Group, a Calabasas real estate team at Christie's International Real Estate Southern California. Every fact names its source, and each page shows when it was last checked. No paid listings.
 
 ## Pages
 
-- [Home](https://lovecalabasas.com/): Calabasas at a glance, upcoming events, and the guide's sections.
+- [Home](https://lovecalabasas.com/): Calabasas at a glance, the moments that make the town home, upcoming events, and the guide's sections.
+- [Stories](https://lovecalabasas.com/stories.html): Love letters to Calabasas. True stories from people who live here, reviewed by a person before publication; community submissions welcome.
+- [Ask](https://lovecalabasas.com/ask.html): Ask anything about Calabasas; a real person who works here answers.
+- [Share your story](https://lovecalabasas.com/submit-story.html): Community story submissions. Nothing is published without the editor's approval; first names only.
 - [Events](https://lovecalabasas.com/events.html): The December calendar (Holiday Roundup, Santa Paws Photobooth, Festival of Lights, Holiday Breakfast with The Grinch) and annual traditions.
 - [Outdoors](https://lovecalabasas.com/outdoors.html): Malibu Creek State Park, King Gillette Ranch, Upper Las Virgenes Canyon, the Calabasas Stairs, Calabasas Peak and city parks, with acres, trailheads and hours.
 - [Local](https://lovecalabasas.com/local.html): The Commons at Calabasas, Old Town, and a dozen confirmed restaurants and coffee spots with addresses.
